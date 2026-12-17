@@ -1,9 +1,8 @@
 # 🧀 FullCheese for NoGrid
 
 **치지직(CHZZK)을 그리드 설치 없이 최고 화질로, 광고는 건너뛰고.**
-**Watch CHZZK in full quality — no Grid, no ad waits.**
 
-[한국어](#한국어) · [English](#english)
+한국어 · [English](#english)
 
 ---
 
@@ -48,6 +47,8 @@ localStorage.setItem("fullcheese.adblock", "off")
 ---
 
 ## English
+
+**Watch CHZZK in full quality — no Grid, no ad waits.**
 
 CHZZK asks you to install Grid (Naver Live Streaming Connector) for high quality, but the 1080p track is already in the player. FullCheese for NoGrid simply selects the highest one.
 
