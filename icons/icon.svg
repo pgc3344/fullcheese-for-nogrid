@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#0E1512"/>
+  <!-- 치즈 조각 -->
+  <path d="M20 86 L100 46 L100 90 Q100 98 92 98 L28 98 Q20 98 20 90 Z" fill="#FFC93C"/>
+  <path d="M20 86 L100 46 L100 62 L20 98 Z" fill="#FFDE7A"/>
+  <circle cx="44" cy="88" r="5.5" fill="#E8A91A"/>
+  <circle cx="68" cy="82" r="4" fill="#E8A91A"/>
+  <circle cx="82" cy="90" r="5" fill="#E8A91A"/>
+  <!-- 재생 버튼 -->
+  <circle cx="64" cy="40" r="22" fill="#00FFA3"/>
+  <path d="M57 29 L57 51 L75 40 Z" fill="#0E1512"/>
+</svg>

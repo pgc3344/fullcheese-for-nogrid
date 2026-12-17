@@ -1,8 +1,8 @@
-# 🧀 FullCheese for NoGrid
+<p align="center"><img src="icons/icon128.png" width="96" alt="FullCheese"></p>
+<h1 align="center">FullCheese for NoGrid</h1>
+<p align="center"><b>치지직, 그리드 없이 최고 화질로.</b><br>CHZZK in full quality — no Grid, no ad waits.</p>
 
-**치지직(CHZZK)을 그리드 설치 없이 최고 화질로, 광고는 건너뛰고.**
-
-한국어 · [English](#english)
+<p align="center"><a href="#한국어">한국어</a> · <a href="#english">English</a></p>
 
 ---
 
@@ -11,7 +11,7 @@
 치지직은 고화질 시청에 그리드(네이버 라이브 스트리밍 커넥터) 설치를 안내하지만, 1080p 트랙은 처음부터 플레이어에 들어 있습니다. FullCheese for NoGrid는 그 중 가장 높은 화질을 골라 줄 뿐입니다.
 
 - 🔒 **권한 0개** — `chzzk.naver.com`에서만 동작하는 스크립트 하나
-- 📦 **빌드 불필요** — 파일 두 개, 압축 풀고 바로 로드
+- 📦 **빌드 불필요** — 스크립트 하나, 압축 풀고 바로 로드
 - 🚫 **P2P 미사용** — 그리드(P2P) 트랙은 고르지 않습니다
 - 💊 **알림** — 방송 화면이 실제로 나오면 위쪽에 알약 알림(`1080p로 재생 중 · 광고 n개 건너뜀`)이 떴다 사라집니다. 백그라운드 탭에서 열었으면 탭을 볼 때, 전체화면이면 전체화면 위에 뜹니다
 - ⏭️ **광고 건너뛰기** — 방송 전 영상 광고는 소리를 끄고 화면을 가린 뒤 SKIP 이 열리는 즉시 누릅니다. 영상 아래 네이버 배너 광고는 숨깁니다
@@ -53,7 +53,7 @@ localStorage.setItem("fullcheese.adblock", "off")
 CHZZK asks you to install Grid (Naver Live Streaming Connector) for high quality, but the 1080p track is already in the player. FullCheese for NoGrid simply selects the highest one.
 
 - 🔒 **Zero permissions** — a single script that runs only on `chzzk.naver.com`
-- 📦 **No build step** — two files, unzip and load
+- 📦 **No build step** — one script, unzip and load
 - 🚫 **No P2P** — Grid (P2P) tracks are never selected
 - 💊 **Notice** — once the stream is actually on screen, a pill toast (`1080p · n ads skipped`) appears at the top. Background tabs show it when you switch to them; fullscreen shows it over the player
 - ⏭️ **Ad skipping** — pre-roll video ads are muted and covered, and SKIP is pressed the moment it unlocks. Naver banner ads under the player are hidden
@@ -93,3 +93,7 @@ localStorage.setItem("fullcheese.adblock", "off")
 Based on the approach in [Ich-mag-dich/fuck-chzzk-grid](https://github.com/Ich-mag-dich/fuck-chzzk-grid) (MIT). Rewritten as a build-free MV3 extension.
 
 License: [MIT](LICENSE)
+
+---
+
+<p align="center"><sub>치지직·네이버와 관련 없는 비공식 프로젝트입니다. · Not affiliated with NAVER or CHZZK. · MIT License</sub></p>
